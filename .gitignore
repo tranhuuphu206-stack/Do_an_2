@@ -1,0 +1,21 @@
+# Môi trường & Thư viện
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Bảo mật & Biến môi trường
+.env
+.env.local
+
+# Dữ liệu cục bộ & Vector DB
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+
+# Thư mục build & Hệ điều hành
+dist/
+build/
+.DS_Store
