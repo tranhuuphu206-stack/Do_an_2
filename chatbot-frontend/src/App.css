@@ -111,7 +111,7 @@ body {
   justify-content: flex-end;
 }
 
-.drawer__account-btn {
+.account-chip {
   max-width: 100%;
   display: flex;
   align-items: center;
@@ -124,17 +124,26 @@ body {
   border-radius: 99px;
   cursor: pointer;
 }
-.drawer__account-btn:hover {
+.account-chip:hover {
   background: var(--bot);
 }
+.account-chip:focus-visible {
+  outline: 3px solid #1c7ea3;
+  outline-offset: 2px;
+}
 
-.drawer__username {
+.account-chip__name {
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
   font-size: 14px;
   font-weight: 700;
+}
+
+/* Bỏ viền đen quanh vòng tròn avatar trong thanh menu bên trái */
+.account-chip .avatar {
+  border: 0;
 }
 
 .avatar {
@@ -197,10 +206,9 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 11px 8px;
+  padding: 0 8px;
   border-bottom: 1.5px solid #c3ccd3;
   font-size: 14px;
-  cursor: pointer;
   border-radius: 8px 8px 0 0;
 }
 .drawer__item:hover {
@@ -210,6 +218,24 @@ body {
   background: var(--user);
   font-weight: 700;
   border-bottom-color: var(--ink);
+}
+.drawer__item-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  padding: 11px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.drawer__item-main:focus-visible {
+  outline: 2px solid #1c7ea3;
+  outline-offset: -2px;
+  border-radius: 6px;
 }
 .drawer__item-text {
   min-width: 0;
